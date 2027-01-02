@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Support Ticket Automation | Joslene Rose Pagaduan</title>
+
+    <meta name="description"
+        content="A case study of an AI-assisted customer support automation system built with n8n, Telegram, Google Gemini, and Google Sheets, with human approval and controlled response delivery.">
+
+    <meta name="author" content="Joslene Rose Pagaduan">
+    <meta name="theme-color" content="#0b0f19">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top portfolio-navbar"
+        data-bs-theme="dark"
+        aria-label="Main navigation">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="../index.html">
+                Joslene<span class="text-accent">.</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../index.html#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section class="case-study-hero">
+            <div class="container">
+
+                <a href="../index.html#projects" class="back-link">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                    Back to Projects
+                </a>
+
+                <span class="section-label">AI and Workflow Automation</span>
+
+                <h1 class="case-study-title">
+                    Customer Support <span class="text-accent">Ticket Automation</span>
+                </h1>
+
+                <p class="case-study-description">
+                    An end-to-end support workflow that receives customer inquiries through Telegram,
+                    creates and tracks tickets, uses Google Gemini to analyze requests and draft replies,
+                    and routes suggested responses to a human agent for approval before delivery.
+                </p>
+
+                <div class="tech-stack mb-4">
+                    <span class="tech-tag">n8n Community Edition</span>
+                    <span class="tech-tag">Telegram Bot API</span>
+                    <span class="tech-tag">Google Gemini</span>
+                    <span class="tech-tag">Google Sheets</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Docker</span>
+                    <span class="tech-tag">Docker Compose</span>
+                    <span class="tech-tag">Ubuntu / WSL2</span>
+                    <span class="tech-tag">Cloudflare Tunnel</span>
+                </div>
+
+                <div class="cs-case-actions">
+                    <a
+                        href="https://github.com/jsln-rs/customer-support-ticket-automation"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary-custom">
+                        View Source Code
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="../index.html#projects" class="btn-outline-custom">
+                        Back to Portfolio
+                    </a>
+                </div>
+
+                <p class="small mt-3">
+                    Portfolio demonstration project. The automation is self-hosted and is not a permanent public demo endpoint.
+                </p>
+
+                <div class="cs-card-preview mt-5" role="img"
+                    aria-label="Workflow preview: Telegram inquiry, Gemini analysis, human approval, and customer response delivery">
+                    <p class="cs-card-preview-title">CUSTOMER INQUIRY TO APPROVED RESPONSE</p>
+                    <div class="cs-card-flow">
+                        <div class="cs-card-flow-step">
+                            <span class="cs-card-flow-icon"><i class="fa-brands fa-telegram" aria-hidden="true"></i></span>
+                            <span class="cs-card-flow-label">Telegram</span>
+                        </div>
+                        <div class="cs-card-flow-step">
+                            <span class="cs-card-flow-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+                            <span class="cs-card-flow-label">Gemini AI</span>
+                        </div>
+                        <div class="cs-card-flow-step">
+                            <span class="cs-card-flow-icon"><i class="fa-solid fa-user-check" aria-hidden="true"></i></span>
+                            <span class="cs-card-flow-label">Human approval</span>
+                        </div>
+                        <div class="cs-card-flow-step">
+                            <span class="cs-card-flow-icon"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>
+                            <span class="cs-card-flow-label">Delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="case-study-section section-alt">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">6</span>
+                            <span class="stat-label">Deployed workflow modules</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">2</span>
+                            <span class="stat-label">Google Sheets tabs</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">HITL</span>
+                            <span class="stat-label">Human approval checkpoint</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">WF-07</span>
+                            <span class="stat-label">Centralized error logging</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="case-study-section">
+            <div class="container">
+                <span class="section-label">Background</span>
+                <h2>Project Overview</h2>
+
+                <p>
+                    Customer support teams often handle repetitive inquiries, manual ticket creation,
+                    response drafting, status updates, and follow-ups across multiple tools. This project
+                    demonstrates how these tasks can be coordinated in an automation workflow while keeping
+                    a human support agent responsible for approving customer-facing responses.
+                </p>
+
+                <p>
+                    A customer sends an inquiry to a Telegram bot. The system validates the incoming message,
+                    creates a ticket, and records it in Google Sheets. Google Gemini then analyzes the inquiry,
+                    assigns a category, priority, and sentiment, summarizes the concern, and prepares a suggested
+                    response. The support team receives the ticket details in a Telegram group, where an
+                    authorized agent can approve or reject the proposed reply.
+                </p>
+
+                <p>
+                    Approved responses pass through a delivery eligibility check before being sent to the customer.
+                    The ticket is then updated and the activity is recorded, making the process easier to trace
+                    and review.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="case-study-section section-alt">
+            <div class="container">
+                <span class="section-label">System Process</span>
+                <h2>How the Automation Works</h2>
+                <p>
+                    The workflow moves from customer intake to AI-assisted analysis, support-team review,
+                    and controlled response delivery.
+                </p>
+
+                <div class="cs-case-flow">
+                    <article class="cs-case-flow-step">
+                        <span class="cs-case-flow-number">01</span>
+                        <span class="cs-workflow-id">WF-01</span>
+                        <h3>Customer inquiry and ticket creation</h3>
+                        <p>The Telegram bot receives the message, validates the inquiry, checks for duplicate intake, creates a ticket, records it, and sends an acknowledgment.</p>
+                    </article>
+
+                    <article class="cs-case-flow-step">
+                        <span class="cs-case-flow-number">02</span>
+                        <span class="cs-workflow-id">WF-03</span>
+                        <h3>AI ticket analysis</h3>
+                        <p>Gemini analyzes the message and returns a structured category, priority, sentiment, summary, and suggested response for the ticket.</p>
+                    </article>
+
+                    <article class="cs-case-flow-step">
+                        <span class="cs-case-flow-number">03</span>
+                        <span class="cs-workflow-id">WF-04</span>
+                        <h3>Support-team notification</h3>
+                        <p>The support group receives the ticket information, AI summary, suggested response, and a clear notice that human approval is required.</p>
+                    </article>
+
+                    <article class="cs-case-flow-step">
+                        <span class="cs-case-flow-number">04</span>
+                        <span class="cs-workflow-id">WF-05</span>
+                        <h3>Human review and approval</h3>
+                        <p>An authorized support agent reviews the suggested response and chooses to approve or reject it. Rejected responses are not sent to the customer.</p>
+                    </article>
+
+                    <article class="cs-case-flow-step">
+                        <span class="cs-case-flow-number">05</span>
+                        <span class="cs-workflow-id">WF-06</span>
+                        <h3>Customer response delivery</h3>
+                        <p>The workflow checks approval, AI completion, approver details, customer chat details, and whether a response was already sent before delivery.</p>
+                    </article>
+
+                    <article class="cs-case-flow-step">
+                        <span class="cs-case-flow-number">06</span>
+                        <span class="cs-workflow-id">WF-07</span>
+                        <h3>Error handling and activity logging</h3>
+                        <p>Workflow failures are captured and recorded in the activity log to support troubleshooting and execution review.</p>
+                    </article>
+                </div>
+
+                <div class="cs-note">
+                    <p>
+                        <strong>Workflow naming note:</strong> The deployed project contains WF-01 and WF-03 through WF-07.
+                        Message validation and ticket creation are handled within WF-01; there is no separate deployed WF-02 workflow.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="case-study-section">
+            <div class="container">
+                <span class="section-label">Core Capabilities</span>
+                <h2>Key Features</h2>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card">
+                            <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+                            <h3>Telegram Customer Intake</h3>
+                            <p>Receives customer messages, validates the inquiry, creates a unique ticket, stores the record, and sends an automatic acknowledgment.</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                            <h3>AI-Assisted Analysis</h3>
+                            <p>Uses Gemini to classify inquiries, assess priority and sentiment, summarize the concern, and draft a suggested reply.</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                            <h3>Human-in-the-Loop Approval</h3>
+                            <p>Requires an authorized support agent to review and approve a suggested response before it can be delivered.</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                            <h3>Duplicate-Delivery Protection</h3>
+                            <p>Checks ticket status and existing delivery fields so a response that has already been sent is blocked from being sent again.</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-table" aria-hidden="true"></i>
+                            <h3>Ticket and Activity Tracking</h3>
+                            <p>Uses Google Sheets to maintain ticket information and a separate activity log for key workflow events.</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                            <h3>Error Handling</h3>
+                            <p>Captures controlled workflow failures and writes structured error information to the activity log for review.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="case-study-section section-alt">
+            <div class="container">
+                <span class="section-label">Data Management</span>
+                <h2>Google Sheets Tracking</h2>
+                <p>The project uses two main sheets to keep support records organized:</p>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                            <h3>Tickets</h3>
+                            <p>Stores ticket identifiers, customer and Telegram references, original inquiry, AI classification, suggested reply, manual-review status, approval details, delivery status, sent response, and timestamps.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="feature-card">
+                            <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+                            <h3>ActivityLog</h3>
+                            <p>Records workflow events such as ticket creation, AI analysis, support notifications, approval or rejection, delivery outcomes, and error records.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="case-study-section">
+            <div class="container">
+                <span class="section-label">Reliability</span>
+                <h2>Approval and Delivery Controls</h2>
+
+                <p>
+                    The delivery workflow does not send a response simply because Gemini generated one.
+                    Before sending, WF-06 checks that the ticket is approved, AI analysis is complete,
+                    an approver is recorded, the customer chat ID and suggested reply are present, and
+                    the sent response and delivery timestamp are still empty.
+                </p>
+
+                <p>
+                    If any required condition is missing, or the response has already been sent, the
+                    eligibility check blocks delivery. This helps prevent unapproved or duplicate customer messages.
+                </p>
+
+                <div class="cs-note">
+                    <p><strong>Human oversight:</strong> Gemini prepares a suggested response; an authorized support agent remains responsible for approving or rejecting it.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="case-study-section section-alt">
+            <div class="container">
+                <span class="section-label">Verification</span>
+                <h2>Testing and Validation</h2>
+
+                <p>
+                    The system was tested through Telegram test inquiries, n8n execution results,
+                    support-group notifications, and the resulting Google Sheets records.
+                </p>
+
+                <ul class="detail-list">
+                    <li>Verified that a new Telegram inquiry creates a ticket and returns an automatic acknowledgment.</li>
+                    <li>Verified that Gemini analysis produces a category, priority, sentiment, summary, and suggested response.</li>
+                    <li>Verified that the support team receives the ticket details and approval controls.</li>
+                    <li>Verified the approval and rejection paths in the human-review workflow.</li>
+                    <li>Verified delivery of an approved response to the customer and updates to the ticket record.</li>
+                    <li>Verified that a previously delivered or resolved ticket is blocked by the delivery eligibility check.</li>
+                    <li>Ran a controlled workflow-failure test and verified that the failure was recorded in ActivityLog.</li>
+                </ul>
+
+                <p>
+                    These are portfolio demonstration tests. Further edge-case, security, and operational
+                    testing would be required before using the system as a production customer-support service.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="case-study-section">
+            <div class="container">
+                <span class="section-label">Implementation</span>
+                <h2>Technology Stack</h2>
+
+                <div class="tech-stack">
+                    <span class="tech-tag">n8n 3.7.6 Community Edition</span>
+                    <span class="tech-tag">Telegram Bot API</span>
+                    <span class="tech-tag">Google Gemini API</span>
+                    <span class="tech-tag">Google Sheets</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Docker Engine</span>
+                    <span class="tech-tag">Docker Compose</span>
+                    <span class="tech-tag">Ubuntu 24.04.5 LTS</span>
+                    <span class="tech-tag">WSL2</span>
+                    <span class="tech-tag">Cloudflare Quick Tunnel</span>
+                    <span class="tech-tag">GitHub</span>
+                </div>
+
+                <h2 class="mt-5">Deployment Scope and Limitations</h2>
+                <p>
+                    The project was developed and demonstrated in a self-hosted environment using Ubuntu
+                    on WSL2, Docker, and n8n Community Edition. Cloudflare Quick Tunnel provided temporary
+                    HTTPS access for webhook connectivity during testing.
+                </p>
+                <p>
+                    Because the demonstration host runs on a local computer, the automation is available
+                    only while the computer, Docker services, n8n, and tunnel are running. A Quick Tunnel
+                    URL may change when the tunnel is restarted. The project is presented as a portfolio
+                    and learning demonstration, not as a permanently hosted 24/7 customer-support service.
+                </p>
+                <p>
+                    Production use would require permanent hosting, operational monitoring, a tested backup
+                    and recovery plan, access controls, and additional reliability and security testing.
+                </p>
+
+                <div class="cs-case-actions">
+                    <a
+                        href="https://github.com/jsln-rs/customer-support-ticket-automation"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary-custom">
+                        Explore GitHub Repository
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a href="../index.html#projects" class="btn-outline-custom">Back to Projects</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-8">
+                    <p>&copy; <span id="currentYear">2027</span> Joslene Rose Pagaduan. All rights reserved.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-links justify-content-md-end">
+                        <a href="mailto:jrosepagaduan@gmail.com" aria-label="Email">
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/jsln-rs" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+
+</body>
+</html>
