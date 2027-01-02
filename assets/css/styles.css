@@ -1105,3 +1105,174 @@ textarea {
         transform: none !important;
     }
 }
+
+
+/* Customer Support Ticket Automation - minimalist workflow preview */
+
+.cs-card-preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 236px;
+    padding: 28px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #111827 0%, #151c2c 100%);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.cs-card-preview-title {
+    margin: 0 0 28px;
+    color: var(--color-primary);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-align: center;
+}
+
+.cs-card-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+}
+
+.cs-card-flow-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    text-align: center;
+}
+
+.cs-card-flow-step:not(:last-child)::after {
+    position: absolute;
+    top: 19px;
+    right: -15px;
+    color: var(--color-primary);
+    content: "\2192";
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.cs-card-flow-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background-color: var(--color-primary-muted);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    border-radius: 50%;
+    color: var(--color-primary);
+    font-size: 1.05rem;
+}
+
+.cs-card-flow-label {
+    color: var(--color-text-secondary);
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* Case-study workflow diagram */
+
+.cs-case-flow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.cs-case-flow-step {
+    height: 100%;
+    padding: 22px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.cs-case-flow-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin-bottom: 14px;
+    background-color: var(--color-primary-muted);
+    border-radius: 50%;
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.cs-case-flow-step h3 {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.cs-case-flow-step p {
+    margin-bottom: 0;
+    font-size: 0.88rem;
+}
+
+.cs-workflow-id {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cs-note {
+    margin-top: 22px;
+    padding: 18px 20px;
+    background-color: var(--color-primary-muted);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    border-radius: var(--radius-md);
+}
+
+.cs-note p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.cs-case-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+@media (max-width: 767.98px) {
+    .cs-card-preview {
+        min-height: 210px;
+        padding: 22px 14px;
+    }
+
+    .cs-card-flow {
+        gap: 6px;
+    }
+
+    .cs-card-flow-step:not(:last-child)::after {
+        right: -9px;
+        font-size: 0.8rem;
+    }
+
+    .cs-card-flow-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 0.9rem;
+    }
+
+    .cs-card-flow-label {
+        font-size: 0.65rem;
+    }
+
+    .cs-case-flow {
+        grid-template-columns: 1fr;
+    }
+}
